@@ -1,5 +1,4 @@
-
-package com.example.proyectobutarque.composables
+package com.example.butarquecompleto.composables
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -21,6 +20,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.butarquecompleto.R
+
+/**
+ * Portada de la capa Industria (sección 1): foto, nombre de la capa,
+ * una frase y el botón «Ver puntos».
+ *
+ * Se abre desde la pantalla de inicio de la app.
+ */
+
 
 @Composable
 fun Seccion1() {
