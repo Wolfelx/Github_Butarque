@@ -22,6 +22,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.butarquecompleto.R
 
+/**
+ *   Esta sección (3) pertenece a Javier A
+ *
+ *
+ */
 @Composable
 fun Seccion3() {
 
